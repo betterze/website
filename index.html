@@ -52,13 +52,13 @@
               <td style="padding:20px;width:100%;vertical-align:middle">
                 <heading>Research</heading>
                 <p>
-                  My research focuses on generative modeling, spanning diffusion models, GANs, and autoregressive models.
-                  I am particularly interested in training efficiency, simpler training frameworks, and efficient architecture design
+                  My research focuses on generative AI for images and video, spanning diffusion models, GANs, and autoregressive models.
+                  I build smaller, faster, and easier-to-train models, and translate research into creative tools at Adobe
                   &mdash; recent work includes
-                  <a href="https://arxiv.org/abs/2512.02012">one-step generation via mean flows</a>,
-                  <a href="https://end2end-diffusion.github.io/irepa">representation alignment for diffusion</a>,
-                  <a href="https://xingjianbai.com/sparse-causal-diffusion/">separable causal inference in video diffusion</a>, and
-                  <a href="https://raev2.github.io">improved representation autoencoders</a>.
+                  <a href="https://peppaking8.github.io/critic-matters/">few-step distillation with stronger, step-aware critics</a>,
+                  <a href="https://real-time-video-research.github.io/editstream/">interactive video generation and editing</a>,
+                  <a href="https://arxiv.org/abs/2512.02012">one-step generation via mean flows</a>, and
+                  <a href="https://end2end-diffusion.github.io/irepa">efficient representation alignment for diffusion</a>.
                 </p>
               </td>
             </tr>
@@ -66,6 +66,62 @@
 
           <!-- Publications -->
           <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+
+
+          <!-- Critic Matters -->
+          <tr>
+            <td style="padding:20px;width:25%;vertical-align:middle">
+              <img src="images/critic_matters.jpg" alt="A Better Critic Matters for Distribution Matching Distillation" width="160" style="border-style: none">
+            </td>
+            <td width="75%" valign="middle">
+              <a href="https://peppaking8.github.io/critic-matters/">
+                <span class="papertitle">A Better Critic Matters for Distribution Matching Distillation</span>
+              </a>
+              <br>
+              <strong>Zongze Wu</strong>,
+              <a href="https://peppaking8.github.io/">Xianbang Wang</a>,
+              <a href="https://gsunshine.github.io/">Zhengyang Geng</a>,
+              <a href="https://github.com/Sugar-caomd">Mingdeng Cao</a>,
+              <a href="https://ztzhang.info/">Zhoutong Zhang</a>,
+              <a href="https://richzhang.github.io/">Richard Zhang</a>,
+              <a href="https://research.adobe.com/person/eli-shechtman/">Eli Shechtman</a>,
+              <a href="https://rmcao.net/">Ruiming Cao</a>
+              <br>
+              <em>arXiv 2026</em>
+              <br>
+              [<a href="https://peppaking8.github.io/critic-matters/">project page</a>]
+              [<a href="https://arxiv.org/abs/2610.42135">arXiv</a>]
+              <p>Trains small, fast few-step diffusion models from much larger multi-step teachers. Joint scaling prevents training collapse, while STAC distinguishes outputs from different generation steps; validated across ImageNet, SDXL, FLUX.2, and Wan2.1 for image and autoregressive video generation.</p>
+            </td>
+          </tr>
+
+
+          <!-- EditStream -->
+          <tr>
+            <td style="padding:20px;width:25%;vertical-align:middle">
+              <img src="images/editstream.jpg" alt="EditStream" width="160" style="border-style: none">
+            </td>
+            <td width="75%" valign="middle">
+              <a href="https://real-time-video-research.github.io/editstream/">
+                <span class="papertitle">EditStream: A Unified Autoregressive Framework for Interactive Video Generation and Editing</span>
+              </a>
+              <br>
+              <a href="https://scholar.google.com.hk/citations?user=QG2AkuYAAAAJ&amp;hl=zh-CN">Yuqian Zhou</a>,
+              Zhenghong Zhou,
+              <strong>Zongze Wu</strong>,
+              Cameron Smith,
+              <a href="https://richzhang.github.io/">Richard Zhang</a>,
+              <a href="https://www.cs.rochester.edu/u/jluo/">Jiebo Luo</a>,
+              <a href="https://research.adobe.com/person/eli-shechtman/">Eli Shechtman</a>,
+              <a href="https://scholar.google.com/citations?user=R0bnqaAAAAAJ&amp;hl=en">Zhe Lin</a>
+              <br>
+              <em>arXiv 2026</em>
+              <br>
+              [<a href="https://real-time-video-research.github.io/editstream/">project page</a>]
+              [<a href="https://arxiv.org/abs/2608.21424">arXiv</a>]
+              <p>One model supports six video generation and editing tasks and is distilled into a four-step autoregressive student, reaching 16 fps at 720p on a single GPU&mdash;14&times; faster than its multi-step teacher.</p>
+            </td>
+          </tr>
 
 
           <!-- RAEv2 -->
