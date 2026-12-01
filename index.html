@@ -55,7 +55,8 @@
                   My research focuses on generative AI for images and video, spanning diffusion models, GANs, and autoregressive models.
                   I build smaller, faster, and easier-to-train models, and translate research into creative tools at Adobe
                   &mdash; recent work includes
-                  <a href="https://peppaking8.github.io/critic-matters/">few-step distillation with stronger, step-aware critics</a>,
+                  few-step distillation with <a href="#l2p-dmd">latent-space supervision for pixel generators</a>
+                  and <a href="https://peppaking8.github.io/critic-matters/">step-aware critics</a>,
                   <a href="https://real-time-video-research.github.io/editstream/">interactive video generation and editing</a>,
                   <a href="https://arxiv.org/abs/2512.02012">one-step generation via mean flows</a>, and
                   <a href="https://end2end-diffusion.github.io/irepa">efficient representation alignment for diffusion</a>.
@@ -65,8 +66,31 @@
           </tbody></table>
 
           <!-- Publications -->
-          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+          <table class="publications" style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
 
+          <!-- L2P-DMD -->
+          <tr id="l2p-dmd">
+            <td style="padding:20px;width:25%;vertical-align:middle">
+              <img src="images/l2p_dmd.jpg" alt="Terraced rice fields generated in four steps by L2P-DMD" width="160" height="160" style="max-width:100%;height:auto">
+            </td>
+            <td width="75%" valign="middle">
+              <a href="https://arxiv.org/abs/2611.35112">
+                <span class="papertitle">L2P-DMD: Latent-Space Supervision for Distilling Few-Step Pixel Diffusion</span>
+              </a>
+              <br>
+              <strong>Zongze Wu</strong>,
+              <a href="https://home.ttic.edu/~nickkolkin/home.html">Nicholas Kolkin</a>,
+              <a href="https://peppaking8.github.io/">Xianbang Wang</a>,
+              <a href="https://rmcao.net/">Ruiming Cao</a>,
+              <a href="https://research.adobe.com/person/eli-shechtman/">Eli Shechtman</a>
+              <br>
+              <em>arXiv 2026</em>
+              <br>
+              [<a href="https://arxiv.org/abs/2611.35112">arXiv</a>]
+              [<a href="https://arxiv.org/pdf/2611.35112">PDF</a>]
+              <p>We use a latent diffusion teacher to train a generator that produces images directly in pixel space. On ImageNet-256, this reduces one-step FID by 24% compared with pixel-space distillation. We also transfer supervision across VAEs and model architectures, distilling FLUX.3 into a DreamLite pixel U-Net for four-step, 1024&times;1024 text-to-image generation.</p>
+            </td>
+          </tr>
 
           <!-- Critic Matters -->
           <tr>

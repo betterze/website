@@ -100,6 +100,13 @@ heading {
   font-weight: 700;
 }
 
+@media (max-width: 480px) {
+  .publications img {
+    width: 20vw;
+    height: auto;
+  }
+}
+
 .name {
   padding-top: 20px;
   margin: 0;
