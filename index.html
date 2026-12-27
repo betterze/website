@@ -52,9 +52,9 @@
               <td style="padding:20px;width:100%;vertical-align:middle">
                 <heading>Research</heading>
                 <p>
-                  My research focuses on generative AI for images and video, spanning diffusion models, GANs, and autoregressive models.
-                  I build smaller, faster, and easier-to-train models, and translate research into creative tools at Adobe
-                  &mdash; recent work includes
+                  I study generative models for images, video, and language, including diffusion models, GANs, and autoregressive models.
+                  I work on making these models smaller, faster, and easier to train, and I build creative tools at Adobe.
+                  My recent work includes <a href="#latent-lattice">efficient language models</a>,
                   few-step distillation with <a href="#l2p-dmd">latent-space supervision for pixel generators</a>
                   and <a href="https://peppaking8.github.io/critic-matters/">step-aware critics</a>,
                   <a href="https://real-time-video-research.github.io/editstream/">interactive video generation and editing</a>,
@@ -92,6 +92,34 @@
             </td>
           </tr>
 
+          <!-- Latent Lattice Language Models -->
+          <tr id="latent-lattice">
+            <td style="padding:20px;width:25%;vertical-align:middle">
+              <a href="https://arxiv.org/html/2611.21608v1#S1.F1">
+                <img src="images/latent_lattice.png" alt="The lattice carries hidden states across tokens at each layer" width="160" style="max-width:100%;height:auto">
+              </a>
+            </td>
+            <td width="75%" valign="middle">
+              <a href="https://shivamduggal4.github.io/latent-lattice-language-models/">
+                <span class="papertitle">Latent Lattice Language Models</span>
+              </a>
+              <br>
+              <a href="https://shivamduggal4.github.io/">Shivam Duggal</a>,
+              <strong>Zongze Wu</strong>,
+              <a href="https://billf.mit.edu/">William T. Freeman</a>,
+              <a href="https://web.mit.edu/torralba/www/">Antonio Torralba</a>,
+              <a href="https://richzhang.github.io/">Richard Zhang</a>,
+              <a href="https://research.adobe.com/person/eli-shechtman/">Eli Shechtman</a>
+              <br>
+              <em>ICLR 2027</em>
+              <br>
+              [<a href="https://shivamduggal4.github.io/latent-lattice-language-models/">project page</a>]
+              [<a href="https://arxiv.org/abs/2611.21608">arXiv</a>]
+              <p>Each layer carries a hidden state from one token to the next. After training on 20 billion FineWeb-Edu tokens, our 406M-parameter model reached a validation perplexity of 14.40, compared with 15.41 for a Transformer of the same size.</p>
+            </td>
+          </tr>
+
+
           <!-- Critic Matters -->
           <tr>
             <td style="padding:20px;width:25%;vertical-align:middle">
@@ -111,7 +139,7 @@
               <a href="https://research.adobe.com/person/eli-shechtman/">Eli Shechtman</a>,
               <a href="https://rmcao.net/">Ruiming Cao</a>
               <br>
-              <em>arXiv 2026</em>
+              <em>ICLR 2027</em>
               <br>
               [<a href="https://peppaking8.github.io/critic-matters/">project page</a>]
               [<a href="https://arxiv.org/abs/2610.42135">arXiv</a>]
@@ -139,7 +167,7 @@
               <a href="https://research.adobe.com/person/eli-shechtman/">Eli Shechtman</a>,
               <a href="https://scholar.google.com/citations?user=R0bnqaAAAAAJ&amp;hl=en">Zhe Lin</a>
               <br>
-              <em>arXiv 2026</em>
+              <em>ICLR 2027</em>
               <br>
               [<a href="https://real-time-video-research.github.io/editstream/">project page</a>]
               [<a href="https://arxiv.org/abs/2608.21424">arXiv</a>]
